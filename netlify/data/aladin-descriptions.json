@@ -1,10 +1,10 @@
 {
   "version": "aladin-descriptions-v1",
   "source": "Aladin ItemLookUp API",
-  "generatedAt": "2026-12-15T23:29:39.788Z",
+  "generatedAt": "2027-01-01T11:13:45.031Z",
   "lookupLimit": 120,
   "descriptionMaxLength": 180,
-  "total": 27,
+  "total": 20,
   "items": [
     {
       "isbn": "9791172131784",
@@ -139,17 +139,6 @@
       "updatedAt": "2026-08-26T01:56:15.734Z"
     },
     {
-      "isbn": "9788998441012",
-      "title": "모순 :양귀자 장편소설",
-      "author": "양귀자",
-      "publisher": "쓰다",
-      "description": "작가 양귀자가 1998년 펴낸 세 번째 장편소설로, 책이 나온 지 한 달 만에 무서운 속도로 베스트셀러 1위에 진입, 출판계를 놀라게 하고 그해 최고의 베스트셀러로 자리 잡으면서 ‘양귀자 소설의 힘’을 다시 한 번 유감없이 보여준 소설이다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=25843736&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/2584/37/cover500/s392131969_1.jpg",
-      "categoryName": "국내도서>소설/시/희곡>한국소설>2000년대 이전 한국소설",
-      "updatedAt": "2026-09-15T08:44:17.721Z"
-    },
-    {
       "isbn": "9791141602451",
       "title": "절창 :구병모 장편소설",
       "author": "구병모",
@@ -161,15 +150,15 @@
       "updatedAt": "2026-08-26T01:56:20.753Z"
     },
     {
-      "isbn": "9788936434120",
-      "title": "소년이 온다 :한강 장편소설",
-      "author": "한강",
-      "publisher": "창비",
-      "description": "섬세한 감수성과 치밀한 문장으로 인간 존재의 본질을 탐구해온 작가 한강의 여섯번째 장편소설. '상처의 구조에 대한 투시와 천착의 서사'를 통해 한강만이 풀어낼 수 있는 방식으로 1980년 5월을 새롭게 조명한다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=40869703&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/4086/97/cover500/8936434128_2.jpg",
-      "categoryName": "국내도서>소설/시/희곡>한국소설>2000년대 이후 한국소설",
-      "updatedAt": "2026-10-01T10:26:35.610Z"
+      "isbn": "9788998441012",
+      "title": "모순 :양귀자 장편소설",
+      "author": "양귀자",
+      "publisher": "쓰다",
+      "description": "작가 양귀자가 1998년 펴낸 세 번째 장편소설로, 책이 나온 지 한 달 만에 무서운 속도로 베스트셀러 1위에 진입, 출판계를 놀라게 하고 그해 최고의 베스트셀러로 자리 잡으면서 ‘양귀자 소설의 힘’을 다시 한 번 유감없이 보여준 소설이다.",
+      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=25843736&partner=openAPI&start=api",
+      "cover": "https://image.aladin.co.kr/product/2584/37/cover500/s392131969_1.jpg",
+      "categoryName": "국내도서>소설/시/희곡>한국소설>2000년대 이전 한국소설",
+      "updatedAt": "2026-09-15T08:44:17.721Z"
     },
     {
       "isbn": "9791141602376",
@@ -183,6 +172,28 @@
       "updatedAt": "2026-10-15T08:22:36.403Z"
     },
     {
+      "isbn": "9788936434120",
+      "title": "소년이 온다 :한강 장편소설",
+      "author": "한강",
+      "publisher": "창비",
+      "description": "섬세한 감수성과 치밀한 문장으로 인간 존재의 본질을 탐구해온 작가 한강의 여섯번째 장편소설. '상처의 구조에 대한 투시와 천착의 서사'를 통해 한강만이 풀어낼 수 있는 방식으로 1980년 5월을 새롭게 조명한다.",
+      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=40869703&partner=openAPI&start=api",
+      "cover": "https://image.aladin.co.kr/product/4086/97/cover500/8936434128_2.jpg",
+      "categoryName": "국내도서>소설/시/희곡>한국소설>2000년대 이후 한국소설",
+      "updatedAt": "2026-10-01T10:26:35.610Z"
+    },
+    {
+      "isbn": "8937460386",
+      "title": "진주안내.진해요람.통영군풍수해지",
+      "author": "경인문화사",
+      "publisher": "민음사",
+      "description": "는 15종에 이르는 번역본이 이미 소개되어 있을 만큼 국내에서 크게 환영받는 작품이다. 이 작품은 서머싯 몸을 전세계에 널리 알린 결정적인 작품으로 제1차 세계대전이 끝난 이듬해인 1919년에 출판되어 대단한 인기를 끌었다.",
+      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=237763&partner=openAPI&start=api",
+      "cover": "https://image.aladin.co.kr/product/23/77/cover500/s692639624_2.jpg",
+      "categoryName": "국내도서>소설/시/희곡>영미소설",
+      "updatedAt": "2026-10-15T08:22:39.832Z"
+    },
+    {
       "isbn": "9791160736885",
       "title": "대학수학",
       "author": "박상원",
@@ -192,39 +203,6 @@
       "cover": "https://image.aladin.co.kr/product/33496/33/cover500/k592938454_1.jpg",
       "categoryName": "국내도서>대학교재/전문서적>자연과학계열>수학",
       "updatedAt": "2026-10-01T10:26:50.796Z"
-    },
-    {
-      "isbn": "9791156640158",
-      "title": "(수식이 보이는) 공학수학",
-      "author": "장윤석",
-      "publisher": "한빛아카데미(교재)",
-      "description": "공학에서 어떤 시스템을 구현하고 분석하려면 이를 수학으로 표현해야 한다. 학생들이 이러한 관점을 이해하고 공학수학에 접근할 수 있도록 집필한 교재다. 한 학기에 공부하기 좋은 적절한 분량으로, 설명이 엄밀한 수학으로 치우치지도 않으면서 과정을 너무 건너뛰지 않도록 구성하였다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=332096961&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/33209/69/cover500/k642937058_1.jpg",
-      "categoryName": "국내도서>대학교재/전문서적>자연과학계열>수학",
-      "updatedAt": "2026-10-15T08:22:01.487Z"
-    },
-    {
-      "isbn": "9788990982612",
-      "title": "백야행.1~2 :하얀 어둠 속을 걷다",
-      "author": "東野圭吾",
-      "publisher": "재인",
-      "description": "히가시노 게이고의 대표작 이 김난주 번역으로 새롭게 출간됐다. 김난주 번역가의 매끄러운 번역으로 새롭게 탄생한 은 섬세한 뉘앙스와 은밀한 복선, 시적인 암시 등 원작의 문학적 특징을 고스란히 살려냈다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=80801844&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/8080/18/cover500/8990982618_1.jpg",
-      "categoryName": "국내도서>소설/시/희곡>추리/미스터리소설>일본 추리/미스터리소설",
-      "updatedAt": "2026-10-01T10:26:57.369Z"
-    },
-    {
-      "isbn": "9788971998427",
-      "title": "위험한 요리사 메리 :마녀라 불린 요리사 '장티푸스 메리' 이야기",
-      "author": "Bartoletti,SusanCampbell",
-      "publisher": "돌베개",
-      "description": "생각하는 돌 18권. 20세기 초 뉴욕시 상류 가정들 사이에서 묵묵하고 솜씨 좋다는 평을 듣던 요리사 메리 맬런이 한순간 ‘장티푸스 메리’라는 오명을 안고 26년간 격리 병동에 유폐되어 삶을 마감해야 했던 기구한 사연을 추적한 책이다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=130938839&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/13093/88/cover500/8971998423_1.jpg",
-      "categoryName": "국내도서>청소년>청소년 역사",
-      "updatedAt": "2026-10-15T08:22:08.929Z"
     },
     {
       "isbn": "9788973814725",
@@ -238,39 +216,6 @@
       "updatedAt": "2026-10-01T10:26:59.288Z"
     },
     {
-      "isbn": "8937460386",
-      "title": "달과 6펜스",
-      "author": "Maugham,WilliamSomerset",
-      "publisher": "민음사",
-      "description": "는 15종에 이르는 번역본이 이미 소개되어 있을 만큼 국내에서 크게 환영받는 작품이다. 이 작품은 서머싯 몸을 전세계에 널리 알린 결정적인 작품으로 제1차 세계대전이 끝난 이듬해인 1919년에 출판되어 대단한 인기를 끌었다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=237763&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/23/77/cover500/s692639624_2.jpg",
-      "categoryName": "국내도서>소설/시/희곡>영미소설",
-      "updatedAt": "2026-10-15T08:22:39.832Z"
-    },
-    {
-      "isbn": "9791197221989",
-      "title": "첫 여름, 완주 :김금희 장편소설",
-      "author": "김금희",
-      "publisher": "무제",
-      "description": "세심한 온정의 세계를 빚어내는 우리 시대의 작가 김금희의 장편소설. 돈을 갚지 않고 사라진 선배 고수미의 고향 완주 마을을 찾은 성우 손열매는 그곳에서 합동 장의사 겸 매점을 운영하는 수미 어머니의 집에 머물게 된다....",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=362755853&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/36275/58/cover500/k692038832_3.jpg",
-      "categoryName": "국내도서>소설/시/희곡>한국소설>2000년대 이후 한국소설",
-      "updatedAt": "2026-10-15T08:21:47.508Z"
-    },
-    {
-      "isbn": "9791169087520",
-      "title": "녹색 절벽의 신자들 :조예은 장편소설",
-      "author": "조예은",
-      "publisher": "오리지널스",
-      "description": "'세상은 곧 멸망할 것이다. 절벽이 세계의 가장 행복한 지점으로 보내줄 것'이라는 교리를 믿는 사이비 종교 단체가 일으킨 집단 자살 사건과 그 진실이 밝혀지기까지 벌어지는 복수와 반전을 그린다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=401291520&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/40129/15/cover500/k242131861_1.jpg",
-      "categoryName": "국내도서>소설/시/희곡>추리/미스터리소설>한국 추리/미스터리소설",
-      "updatedAt": "2026-10-15T08:21:46.257Z"
-    },
-    {
       "isbn": "9788964212936",
       "title": "최적설계입문",
       "author": "Arora,JasbirSingh",
@@ -280,28 +225,6 @@
       "cover": "https://image.aladin.co.kr/product/10726/16/cover500/8964212932_1.jpg",
       "categoryName": "국내도서>대학교재/전문서적>공학계열>기계공학>기계설계/공작",
       "updatedAt": "2026-10-01T10:27:01.620Z"
-    },
-    {
-      "isbn": "9791156751519",
-      "title": "멋진 신세계",
-      "author": "Huxley,Aldous",
-      "publisher": "푸른숲주니어",
-      "description": "디스토피아를 그린 20세기 최고의 예언적 소설 중 하나”로 꼽히며, BBC가 영미권의 100대 소설. 지금으로부터 500여 년 뒤, 26세기 지구가 무대로, 아이들은 더 이상 여자의 몸에서 태어나지 않고, 컨베이어 벨트 생산라인을 따라 완성된다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=122215338&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/12221/53/cover500/k782531541_2.jpg",
-      "categoryName": "국내도서>청소년>청소년 문학>청소년 소설",
-      "updatedAt": "2026-10-01T10:27:02.877Z"
-    },
-    {
-      "isbn": "9791124264461",
-      "title": "(한글) 변호사시험용 법전 :공법민사법형사법",
-      "author": "법조문연구회",
-      "publisher": "법학사",
-      "description": "법무부 변호사시험장 제공 법전과 동일한 체계·판형 및 법령 수록, 제15회 변호사시험 법전을 따르고 동일한 판형으로 제작하였다. 법제처 온라인 한글 법령 서비스를 바탕으로 한글화하고 2026년 4월 2일 현재 공포된 법령 개정사항을 반영하였다.",
-      "link": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=390011409&partner=openAPI&start=api",
-      "cover": "https://image.aladin.co.kr/product/39001/14/cover500/k882137229_1.jpg",
-      "categoryName": "국내도서>수험서/자격증>인문/사회/법(고등고시)>수험법전",
-      "updatedAt": "2026-10-01T10:27:01.113Z"
     }
   ]
 }
